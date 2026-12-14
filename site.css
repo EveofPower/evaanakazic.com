@@ -1,0 +1,55 @@
+/* VOICE: quiet, exact, futuristic — an advisor's living grid, not a product page.
+   IDEA: a painted night over Europe that opens into a teal space of hardware, which keeps moving at the page's edges.
+   PICTURE: Eva assembling Europe's energy system, station by station; holographic echoes drift beside every section.
+   COLOUR and TYPE: #10272D, #292D30, #A3B4B8, #22B5B5, #F4F3EF, gold #C5AB79 for Ljubljana only. One sans family; italics only in Substack text.
+   LAYOUT: fixed band on top; full-bleed dive; content in a centre column with live space in the outer fifths; grain-blended footer. */
+:root{color-scheme:dark;--deep:#10272D;--char:#292D30;--mist:#A3B4B8;--teal:#22B5B5;--paper:#F4F3EF;--gold:#C5AB79;
+  --line:rgba(163,180,184,.24);--s:"Helvetica Neue",Helvetica,Inter,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;background:#081a1f}
+body{margin:0;background:#081a1f;color:#d4dddf;font:300 17px/1.6 var(--s);overflow-x:clip}
+h1,h2,h3{font-family:var(--s);font-weight:300;color:var(--paper);line-height:1.12;text-wrap:balance;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.label{font:500 11px/1.4 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin:0 0 14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a:focus-visible,button:focus-visible{outline:1px solid var(--teal);outline-offset:4px}
+
+/* band on top */
+.nav{position:fixed;inset:0 0 auto;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:10px 24px;flex-wrap:wrap;padding:16px max(4vw,20px);background:linear-gradient(rgba(8,26,31,.78),rgba(8,26,31,.45));backdrop-filter:blur(8px);border-bottom:1px solid rgba(244,243,239,.12)}
+.nav .mark{text-decoration:none;font:700 14px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--paper);padding:10px 0}
+.nav ul{display:flex;align-items:center;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav li+li::before{content:"";display:inline-block;width:1px;height:12px;background:rgba(163,180,184,.5);margin:0 18px;vertical-align:middle}
+.nav ul a{text-decoration:none;font:400 11px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--mist);padding:12px 0;display:inline-block}
+.nav ul a:hover,.nav ul a[aria-current]{color:var(--paper)}
+@media(max-width:600px){.nav{padding:12px 18px}.nav li+li::before{margin:0 10px}.nav ul a{letter-spacing:.14em}}
+
+/* live space behind the whole page */
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.ghosts{position:absolute;left:0;right:0;top:0;z-index:1;pointer-events:none;overflow:hidden;opacity:0;transition:opacity 1s}
+.ghosts.on{opacity:1}
+.ghosts img{position:absolute;height:min(46vh,440px);width:auto;opacity:.34;will-change:transform}
+main,.sect,footer{position:relative;z-index:2}
+.col{width:min(1000px,62vw);margin:0 auto;padding:clamp(56px,8vw,110px) clamp(20px,3vw,48px);background:linear-gradient(90deg,rgba(8,26,31,0),rgba(8,26,31,.82) 7%,rgba(8,26,31,.82) 93%,rgba(8,26,31,0))}
+@media(max-width:900px){.col{width:100%;background:rgba(8,26,31,.8)}}
+
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;text-decoration:none;font:400 11px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(244,243,239,.5);color:var(--paper);transition:background .3s,color .3s}
+.btn:hover{background:var(--paper);color:var(--deep)}
+
+/* footer, blended with grain */
+footer{margin-top:-120px;padding:200px max(4vw,20px) 34px;color:var(--mist);-webkit-mask-image:linear-gradient(transparent,#000 120px);mask-image:linear-gradient(transparent,#000 120px);
+  background:linear-gradient(rgba(8,26,31,0),rgba(13,34,39,.92) 45%,#0d2227),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .64 0 0 0 0 .71 0 0 0 0 .72 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+footer .row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 40px;flex-wrap:wrap;max-width:1240px;margin:0 auto}
+footer .name{font:700 15px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--paper);margin:0 0 12px}
+footer .role{margin:0;font-size:15px}
+footer .links{display:flex;align-items:center;flex-wrap:wrap;gap:6px 0}
+footer .links a{text-decoration:none;font:400 11px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--mist);padding:12px 0}
+footer .links a:hover{color:var(--paper)}
+footer .links .sep{width:1px;height:12px;background:rgba(163,180,184,.5);margin:0 16px}
+footer .soc{display:flex;gap:6px;margin-left:18px}
+footer .soc a{display:grid;place-items:center;width:38px;height:38px;border:1px solid rgba(163,180,184,.35);border-radius:50%;padding:0;color:var(--paper)}
+footer .soc a:hover{border-color:var(--teal);color:var(--teal)}
+footer .soc svg{width:15px;height:15px;fill:currentColor}
+footer small{display:block;max-width:1240px;margin:22px auto 0;font-size:11px;letter-spacing:.06em;color:#7f9297}
+.wm{display:inline-block;line-height:0;vertical-align:middle}.wm svg{display:block;height:var(--ch,10px);width:auto}
+.nav .mark{display:flex;align-items:center;min-height:32px}

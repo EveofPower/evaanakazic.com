@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Eva Ana Kazič</title>
+<meta name="claude:search" content="About page of Eva Ana Kazič: biography beside a black-and-white photo of her, linked to the text by thin teal threads.">
+<meta name="description" content="Eva Ana Kazič works where new technology meets critical infrastructure: advisory on commercialisation, compliance and market entry since 2015.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,700;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main"><a class="mark" href="index.html" aria-label="Eva Ana Kazič, home"><span class="wm" style="--ch:10.5px"></span></a><ul><li><a href="eve-of-power.html">The Eve of Power</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<main class="sect"><style>
+.pg{padding-top:clamp(120px,14vw,170px);position:relative}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) 44%;gap:clamp(36px,5vw,80px);align-items:start;position:relative}
+.ab h1{font-size:clamp(40px,5vw,64px);margin-bottom:.3em}
+.ab .role{color:var(--mist);margin-bottom:2em}
+.ab p.big{font-size:20px;color:#cfd9db}
+.ab h2{font:500 11px/1.4 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin:2.6em 0 1em}
+.ab ul.past{list-style:none;padding:0;margin:0}
+.ab ul.past li{padding:12px 0;border-top:1px solid var(--line)}
+.ab ul.past li:last-child{border-bottom:1px solid var(--line)}
+.ab ul.past b{font-weight:500;color:var(--paper)}
+.ab .clients{color:#cfd9db}
+.pin{position:relative;color:var(--paper);box-shadow:inset 0 -1px 0 rgba(34,181,181,.55)}
+
+.ph{position:sticky;top:110px}
+.ph img{display:block;width:100%;height:auto}
+.win{position:relative;z-index:2;background:#0c2227}
+.pic{position:relative;overflow:hidden}
+.pic::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(180deg,rgba(16,39,45,.22) 0 1px,transparent 1px 3px)}
+.wbar,.wst{display:none;justify-content:space-between;align-items:center;padding:9px 12px;font:500 9.5px/1 var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--mist);background:rgba(10,30,35,.9)}
+.wbar{border-bottom:1px solid rgba(34,181,181,.25)}.wst{border-top:1px solid rgba(34,181,181,.25)}
+.wbar b{display:inline-block;width:6px;height:6px;border-radius:50%;background:#22B5B5;box-shadow:0 0 8px #22B5B5;margin-right:8px;animation:bl 2.4s ease-in-out infinite}
+.wbar .sq i{display:inline-block;width:7px;height:7px;border:1px solid rgba(163,180,184,.55);margin-left:5px}
+@keyframes bl{50%{opacity:.25}}
+.br{display:none;position:absolute;width:14px;height:14px;border:0 solid #22B5B5;z-index:3}
+.br.a{left:-5px;top:-5px;border-width:2px 0 0 2px}.br.b{right:-5px;top:-5px;border-width:2px 2px 0 0}.br.c{left:-5px;bottom:-5px;border-width:0 0 2px 2px}.br.d{right:-5px;bottom:-5px;border-width:0 2px 2px 0}
+.echo{display:none;position:absolute;inset:0;z-index:1;pointer-events:none}
+.echo i{position:absolute;inset:0;border:1px solid rgba(34,181,181,.5);animation:grow 6s linear infinite;opacity:0}
+.echo i:nth-child(2){animation-delay:-2s}.echo i:nth-child(3){animation-delay:-4s}
+@keyframes grow{0%{inset:0;opacity:.55}100%{inset:-46px;opacity:0}}
+.bus{display:none;position:absolute;left:-22px;top:6%;bottom:6%;width:22px;z-index:1;border-left:1px solid rgba(34,181,181,.6);background:repeating-linear-gradient(180deg,rgba(34,181,181,.55) 0 1px,transparent 1px 18px) right/10px 100% no-repeat}
+.att{position:absolute;left:0;top:0;width:0;height:100%}
+/* A terminal */
+.win{border:1px solid rgba(34,181,181,.38);box-shadow:0 0 50px rgba(34,181,181,.08)}
+.x{border:1px solid rgba(34,181,181,.38);box-shadow:0 0 50px rgba(34,181,181,.08)}
+.wbar,.wst{display:flex!important}
+.br{display:block}
+.threads{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:2}
+.threads path{fill:none;stroke:#22B5B5;stroke-width:1;opacity:.55;stroke-dasharray:2 7;animation:pull 2.4s linear infinite}
+.threads path.solid{stroke-dasharray:none;opacity:.18}
+.threads circle{fill:#22B5B5}
+@keyframes pull{to{stroke-dashoffset:-36}}
+@media(prefers-reduced-motion:reduce){.threads path{animation:none}}
+.phm{display:none}
+@media(max-width:860px){
+ .pg{--ph:calc(100vw*1.2);padding-top:calc(var(--navh,96px) + var(--ph)*.54)}
+ .ab{grid-template-columns:1fr;position:relative;z-index:1;margin:0 calc(-1*clamp(20px,3vw,48px));padding:0 clamp(20px,3vw,48px) 20px;background:linear-gradient(180deg,rgba(8,26,31,0) 0,rgba(8,26,31,.55) 90px,rgba(8,26,31,.96) 230px)}
+ .ph,.threads{display:none}
+ .phm{display:block;position:fixed;left:0;right:0;top:var(--navh,96px);height:var(--ph);margin:0;z-index:0}
+ .phm img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+ .phm::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,31,0) 0,rgba(8,26,31,0) 42%,rgba(8,26,31,.7) 62%,rgba(8,26,31,.97) 100%)}
+}
+</style>
+<div class="col pg">
+ <figure class="phm" aria-hidden="true"><img src="img/about/eva-face.webp" width="720" height="900" alt=""></figure>
+ <div class="ab" id="ab">
+  <div class="tx">
+  <p class="label">About</p>
+  <h1>Eva Ana Kazič</h1>
+  <p class="role">Advisor on energy, grid and AI infrastructure</p>
+  <p class="big">Eva Ana Kazič works where new technology meets <span class="pin" data-y=".22">critical infrastructure</span>. Hardware, software, and everything between a working prototype and a system that runs in the field: regulation, certification, partners and procurement.</p>
+
+  <p>Since 2015 she has advised startups, manufacturers, investment funds and industrial groups on commercialisation, compliance and market entry.</p>
+  <p>For larger clients she has built consortia and prepared tenders, delivered ESG analyses and client breakdowns, and guided companies through the move to new technologies.</p>
+  <p>She co-founded Motoma SE and led sales for Motoma Europe, the European arm of Shenzhen Motoma Power, a clean-energy hardware producer. Her work there focused on bringing <span class="pin" data-y=".55">distributed energy storage</span> to European markets. She handled EU compliance and certification, recycling requirements, and contracts with distributors and partners.</p>
+  <p>Before Motoma, her path ran from product dissemination to infrastructure. She founded <span class="pin" data-y=".68">All Around Eve</span>, a media company that grew into sustainable consumer and lifestyle products made with premium textile and leather manufacturers. As Chief Communications Officer at XLAB, she then led strategic communication and positioning for advanced R&amp;D and EU-funded projects in cloud infrastructure, IoT and <span class="pin" data-y=".8">cybersecurity</span> — turning research into products and partnerships that worked both commercially and institutionally. She went on to co-found Enver, building product authentication and traceability systems for lifecycle transparency and supply-chain integrity; led Masca Produkcija, which co-developed sustainable and medical products with Chemosvit Fibrochem, through an acquisition; and, as COO of Majbert Pharm, ran sales, tenders and government accounts for a medical-device distributor.</p>
+
+  <h2>Selected clients</h2>
+  <p class="clients">Sidus Energy, Petrol, World Bank, Energya Group, European Parliament, Hydrogen Europe, Antea Group, Schwarz Gruppe, Slovene Enterprise Fund, MC Public Affairs Luxembourg, United Petroenergy Corporation, Beyond Motors, ESG Studios, Netcetera, Venture Gates and CPV.</p>
+  <p>She is a two-time <span class="pin" data-y=".9">TEDx speaker</span>.</p>
+  </div>
+  <figure class="ph" id="ph" style="margin:0">
+   <div class="win">
+    <div class="wbar"><span><b></b>ID · Eva Ana Kazič</span><span class="sq"><i></i><i></i><i></i></span></div>
+    <div class="pic"><img src="img/about/eva-plain.webp" width="760" height="926" alt="Eva Ana Kazič"></div>
+    <div class="wst"><span>Signal · Connected</span><span>04 links</span></div>
+   </div>
+   <span class="br a"></span><span class="br b"></span><span class="br c"></span><span class="br d"></span>
+   <span class="att" id="att"></span>
+  </figure>
+  <svg class="threads" id="threads" aria-hidden="true"></svg>
+ </div>
+</div>
+<script>
+(() => {
+  const nv = document.querySelector('.nav'); const setN = () => nv && document.documentElement.style.setProperty('--navh', nv.offsetHeight + 'px'); setN(); addEventListener('resize', setN);
+  const ab = document.getElementById('ab'), ph = document.getElementById('ph'), sv = document.getElementById('threads');
+  const pins = [...ab.querySelectorAll('.pin')];
+  function draw() {
+    if (getComputedStyle(sv).display === 'none') return;
+    const A = ab.getBoundingClientRect(), P = ph.getBoundingClientRect();
+    sv.setAttribute('viewBox', `0 0 ${A.width} ${A.height}`);
+    let h = '';
+    pins.forEach((el, i) => {
+      const r = el.getBoundingClientRect(), rs = el.getClientRects(), last = rs[rs.length - 1] || r;
+      const T = ab.querySelector('.tx').getBoundingClientRect();
+      const x1 = T.right - A.left + 10, y1 = last.top + last.height*.55 - A.top;
+      const vis = Math.max(0, 1 - Math.max(0, Math.abs(last.top + last.height/2 - (P.top + P.height/2)) - P.height*.55)/260);
+      if (vis <= 0) return;
+      const at = document.getElementById('att').getBoundingClientRect(), pic = ph.querySelector('.pic').getBoundingClientRect(); const x2 = at.left - A.left, y2 = pic.top - A.top + pic.height*(+el.dataset.y);
+      const dx = Math.max(24, (x2 - x1)*.5);
+      const d = `M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}`;
+      h += `<g opacity="${vis.toFixed(2)}"><path class="solid" d="${d}"/><path d="${d}" style="animation-delay:${-i*.4}s"/><circle cx="${x1}" cy="${y1}" r="2.2"/><rect x="${x2-3}" y="${y2-3}" width="6" height="6" fill="#0c2227" stroke="#22B5B5" stroke-width="1"/></g>`;
+    });
+    sv.innerHTML = h;
+  }
+  let raf = 0; const go = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); };
+  addEventListener('scroll', go, { passive: true }); addEventListener('resize', go);
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(go);
+  ph.querySelector('img').addEventListener('load', go); go();
+})();
+</script>
+</main>
+<footer>
+  <div class="row">
+    <div><p class="name"><span class="wm" style="--ch:11px"></span></p><p class="role">Advisor on energy, grid and AI infrastructure</p></div>
+    <div class="links"><a href="eve-of-power.html">The Eve of Power</a><span class="sep"></span><a href="about.html">About</a><span class="sep"></span><a href="contact.html">Contact</a>
+      <!-- LinkedIn, Instagram, X and YouTube links: add the profile URLs in the polishing step -->
+      <span class="soc"><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 3.6c2.7 0 3 0 4.1.1 2.7.1 4 1.4 4.1 4.1.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 2.7-1.4 4-4.1 4.1-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1.1-.1-1.4-.1-4.1s0-3 .1-4.1C3.9 5.1 5.2 3.8 7.9 3.7c1.1-.1 1.4-.1 4.1-.1zM12 2c-2.7 0-3.1 0-4.2.1-3.6.2-5.6 2.2-5.8 5.8C2 8.9 2 9.3 2 12s0 3.1.1 4.2c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.5.1 4.2.1s3.1 0 4.2-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.5.1-4.2s0-3.1-.1-4.2c-.2-3.6-2.2-5.6-5.8-5.8C15.1 2 14.7 2 12 2z"/></svg></a><a href="#" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://substack.com/@eveofpower" aria-label="Substack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v2.4H4zm0 4.6h16V10H4zM4 12.2h16V21l-8-4.5L4 21z"/></svg></a></span></div>
+  </div>
+  <small>© <span id="year"></span> Eva Ana Kazič</small>
+</footer>
+<script>{const y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();}</script>
+<script src="wordmark.js"></script>
+<script src="space.js"></script>
+</body>
+</html>
