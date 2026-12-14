@@ -13,7 +13,7 @@ window.WM = (() => {
   }
   function svg(fs = 100) {
     const L = layout(fs), id = 'wm' + Math.random().toString(36).slice(2, 8), pts = `${L.cx - L.half},${L.yTop} ${L.cx},${L.y} ${L.cx + L.half},${L.yTop}`;
-    return `<svg viewBox="0 ${-0.5} ${L.w} ${L.base + 1}" role="img" aria-label="Eva Ana Kazič" style="overflow:visible">
+    return `<svg viewBox="0 ${-0.5} ${L.w} ${L.base + 1}" role="img" aria-label="Eva Ana Kazic" style="overflow:visible">
       <defs><mask id="m${id}" maskUnits="userSpaceOnUse"><rect x="-10" y="-50" width="${L.w + 20}" height="${L.base + 100}" fill="#fff"/>
       <polyline points="${pts}" fill="none" stroke="#000" stroke-width="${L.gap}" stroke-linejoin="miter"/></mask>
       <clipPath id="c${id}"><rect x="-10" y="${L.top}" width="${L.w + 20}" height="${L.base + 10}"/></clipPath></defs>
